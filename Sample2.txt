@@ -1,0 +1,5 @@
+#include <iostream>
+using namespace std;int calculateTotal(int a,int b){int sum=a+b;if(sum>100){
+cout<<"High Value!";while(sum>100){sum--;}}return sum;}
+int main(){int x=50;int y=60;int result=calculateTotal(x,y);
+cout<<"Final: "<<result;return 0;}
